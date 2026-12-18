@@ -13,11 +13,35 @@ Algorithm:
  
 Program:
 
-//type your code here
+```
+#include <stdio.h>
 
+int main()
+{
+    int stack[100], top = -1;
+    int n, i;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &stack[++top]);
+    }
+
+    printf("Stack elements are:\n");
+
+    for(i = top; i >= 0; i--)
+    {
+        printf("%d\n", stack[i]);
+    }
+
+    return 0;
+}
+```
 Output:
 
-//paste your output here
+<img width="770" height="280" alt="image" src="https://github.com/user-attachments/assets/e8505643-8093-42cb-b26c-399d1c54dcb7" />
 
 
 
@@ -36,11 +60,42 @@ Algorithm:
  
 Program:
 
-//type your code here
+```
+#include <stdio.h>
 
+int main()
+{
+    int stack[100], top = -1;
+    int n, i, element;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++)
+    {
+        printf("Enter element: ");
+        scanf("%d", &stack[++top]);
+    }
+
+    printf("Enter element to push: ");
+    scanf("%d", &element);
+
+    top++;
+    stack[top] = element;
+
+    printf("Stack after PUSH:\n");
+
+    for(i = top; i >= 0; i--)
+    {
+        printf("%d\n", stack[i]);
+    }
+
+    return 0;
+}
+```
 Output:
 
-//paste your output here
+<img width="793" height="273" alt="image" src="https://github.com/user-attachments/assets/b51a0c63-15d3-4230-8dcc-3af25df9fc8f" />
 
 
 
@@ -62,11 +117,35 @@ Algorithm:
  
 Program:
 
-//type your code here
+```
+#include <stdio.h>
 
+int main()
+{
+    int queue[100], front = 0, rear = -1;
+    int n, i;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &queue[++rear]);
+    }
+
+    printf("Queue elements are:\n");
+
+    for(i = front; i <= rear; i++)
+    {
+        printf("%d ", queue[i]);
+    }
+
+    return 0;
+}
+```
 Output:
 
-//paste your output here
+<img width="703" height="203" alt="image" src="https://github.com/user-attachments/assets/e6798c6e-974a-40c9-90fa-e9923c72399c" />
 
 
 Result:
@@ -86,11 +165,42 @@ Algorithm:
 
 Program:
 
-//type your code here
+```
+#include <stdio.h>
 
+int main()
+{
+    int queue[100], front = 0, rear = -1;
+    int n, i, element;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    for(i = 0; i < n; i++)
+    {
+        printf("Enter element: ");
+        scanf("%d", &queue[++rear]);
+    }
+
+    printf("Enter element to insert: ");
+    scanf("%d", &element);
+
+    rear++;
+    queue[rear] = element;
+
+    printf("Queue after insertion:\n");
+
+    for(i = front; i <= rear; i++)
+    {
+        printf("%d ", queue[i]);
+    }
+
+    return 0;
+}
+```
 Output:
 
-//paste your output here
+<img width="687" height="198" alt="image" src="https://github.com/user-attachments/assets/52150785-729d-4bed-8f08-44ba84f2c1c3" />
 
 Result:
 Thus, the program to insert elements in queue using array is verified successfully.
@@ -121,11 +231,23 @@ o	After deletion, check if the front pointer has passed the rear pointer (front 
 
 Program:
 
-//type your code here
-
+```
+void deleteElement(int queue[], int *front, int *rear)
+{
+    if(*front > *rear)
+    {
+        printf("Queue is empty");
+    }
+    else
+    {
+        printf("Deleted element = %d\n", queue[*front]);
+        (*front)++;
+    }
+}
+```
 Output:
 
-//paste your output here
+<img width="681" height="97" alt="image" src="https://github.com/user-attachments/assets/5fad460f-840e-4b45-8698-aaecf52efd5d" />
 
 
 Result:
